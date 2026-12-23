@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:95ba6d97de0fe11a7b165daf7e12082fc7a7a5c60aad05711d0b30f466557abe",
+  "claims": [
+    {
+      "id": "claim_4dbb47b7c0684bb1a7f4e18f4b167ecd",
+      "statement": "仓库是 Go 1.24 的 CPA 额度观察 sidecar，程序入口是 cmd/cpa-manager。",
+      "evidence": [
+        {
+          "resource": "repo://cmd/cpa-manager/main.go#L1-L8",
+          "version": "repo-lines-v1:sha256:6d13462bfcd49904ab8a53c705931d15297f5f05d59ff6d247f58265d7472d7a:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTc2OGU5NTQ1NGFmYzE4ZjA0YjU2ZDdhZmZjNTI2YzY4NmM1ZDFlZTU4ZTgyMzM3MTQ2ZTMxMTgyMjU3NWNkMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGYxZDAzNmNiYmYzZGY0NmUyMDQ1MDcxZTA4MjI0NWVjZTIwNGM3ZjUzZWNmMGE0ZTAyMmJmZjliYjIyOGY0NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzJjOTRkNmVjOTQ2NjFjNjY2NTY5ZmJmMzJjMTE3YmQxZWUwNjU1MTRiZjUyN2JmNGM3OWZlOWM2N2I2OGRmNiJ9"
+        },
+        {
+          "resource": "repo://go.mod#L1-L3",
+          "version": "repo-lines-v1:sha256:2e4b8777721473cc0df385877c368cf9440193872b193192c6ac2e57a1456701:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2VjZmVmOGU3MjljYmI5Nzc3YzY4Y2VlMDE4MzRkODdjZTFjZmEwMzUyMGU3N2ZhOWYwYzU4ZjcwNDBjMWNhMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzUyZGM5MzI2OGNiMDU3YTVhZGFhNjEyNWI3ZDkwOTZkN2JmYjU2N2VhMTcyYzQ3OWNmZGZiOTRhYjcwZjY5MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZThiZGY4ZDNkMjUzYmZjZDBiYTk1MjhlNDMzM2I3MTU4YTlhZjNhMTE1ZTNlMDJmMWNiYzZiZTQ4ZmM0NDAyNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_ae7f60c05fc646b09a298ad72319b886",
+      "statement": "回归验证命令是 go vet ./... 与 go test -race ./...，测试使用合成契约 fixture/httptest，不使用真实账号或真实上游返回。",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L201-L207",
+          "version": "repo-lines-v1:sha256:ffdde85f7963a8edea243d129400bf3c01fd7bf2ea8d92e9e40bd816816366fa:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTIzNmU3ZmMwMmI3ZmY4ODI0OTM1M2NlZDRhODczNDA0NTQ3NWRhNTQ0NmEzZmFkNDc1M2Y4ZTI4MWFjNzJhOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDdjMDZjNTYxZDVjMzI3MzQzNjg1MjY4YTQ2YjMzOTFmMzk5OGVlZTg5MGQyYmU1MWYwZDIxY2M0YTUzYWU2ZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzk3NDFmYTI3MmRhZThiODdjZWY1MzE2NjIzZGEwZjE1OWI4ZjY1Y2Y1YzlkNzUzMDBiOWQ0ODg5ZDA1NDViYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmZmMDlmOTM1NGY5NTcxOWQ5NTNiMWVhMDM5YmM4YTM4M2EwODBkNjRjZTU3OTZlNDNmNDE4OTNmMzQ2ZDVhZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_dda6e9c77b2e424c8f41b788724657e4",
+      "statement": "仓库只有 OpenWiki 文档更新工作流（每日定时与手动触发），没有测试 CI。",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/openwiki-update.yml#L1-L20",
+          "version": "repo-lines-v1:sha256:726671f214fc48935168c4e4a3e14deb2daca945dccee16f7e73d3475220b7f0:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA2MDI3ODdhZjZkY2MwODM0ZGUxMjFjYmIxY2I5NWY5NDU5YjcyMWVhYjAzNDlmMTA1MDFiOTk2YzFjNzdmZmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImExYzlkZTIzZmI1MzZmMmMxZTdkMjk3Yjk2NGRhMTk5MTkzNjAxZjMxNjdhYTM2NTQ2MmU3ZjNjNzU3N2RkOTEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImFhZDVlY2I5NDI1MGZlNjFjYWJhYTJiZTQzMGYyMjc2YTgxOWM1OWUwMDFmNzNmMGI3NTFlZmM1ZTkyMGZjYTIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_a558ad6ae43c45d4b9b32859001ec2ae",
+      "statement": "docs/adr 是本仓的架构决策索引，当前 7 条 ADR 均为 2026-12-23 依据现有实现逆向补齐的 Accepted (retrospective) 记录。",
+      "evidence": [
+        {
+          "resource": "repo://docs/adr/README.md#L1-L8",
+          "version": "repo-lines-v1:sha256:eff0d90ee0bff6e7a35ae3981644882410d2859d1bdbd00f28860d2562a64ad0:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzZkNjJlN2U4ODE4ZmYwYTM3NWJmZjY2ODlhZTM0MjE2NTJiNWFmZTY0MjhiOTc4MjM3M2RmN2EwYTg2YzUyNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDFiYTQ3MTljODBiNmZlOTExYjA5MWE3YzA1MTI0YjY0ZWVlY2U5NjRlMDljMDU4ZWY4Zjk4MDVkYWNhNTQ2YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGVhZjIyNDEyNWI5M2YwM2IyZmE5OWYyYmI2YTYxYThhOGQxNTBhMzUwMmEwOTEwYjNlYmEwZmY0NjI2MTE0MSJ9"
+        },
+        {
+          "resource": "repo://docs/adr/README.md#L43-L56",
+          "version": "repo-lines-v1:sha256:9a528790fe216a82147c95a4a2b79ce3a1a7f23409c0ab95a9357f79bcb71675:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImIyY2EwM2M1NGRjMzY1NWYyNzRlNGRhZTg0MDIyMTJlMjhiZjQ2NWZiMzg4MjI1ZDM4MWVhMGIwYTEyZDk1OTciLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc2NjkwYWRiNjQxOGVjYmVhZmNlYTJmZGFlNWUyY2VmNzQ4OTU3ZjkzMjRiM2MxYjhkNGEyZmFkYzM5MzVkNWYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjczOWUxNzYwNWE5ZDNjZmI3MDU0MTBkYzc3MzYxY2IwMGUwZGE3ZThlZWZiYjQ1ZDg1NGQ2NTcyNjkwZmVmYjQifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_88e3ac2e36ec4720a6952cbf2f5cc686",
+      "statement": "docs/alert-noise-plan.md 正文仍写“待实现”，但降噪功能已由 PR #3 合入；应以 notify/policy 代码与该文档第 8.1 节为准。",
+      "evidence": [
+        {
+          "resource": "repo://docs/alert-noise-plan.md#L1-L4",
+          "version": "repo-lines-v1:sha256:90eed19eca532f2187296276699028a15b4af5508fd20e88f9e55bc870b3e7b9:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWI4NTFmODQ4ZTE5NzYzNTdlMzgwNWYxYzE0OGQxMDNjMWU5MmI0NmQ3NDFlMTVkZjY0ZTFlN2NiNTg5ZGEyYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNWU2ODYwZDFjYmIwODdjNmU3NzFiMTBjZmMzYTBhNjM5ZDkzZGMxMTY3M2MwNWQ5MjFjZTE2NjhhYjI3NzI0NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmNlYjc0YTU0MjNiZWU3OTJkOWIyYTFmOGRhYjEwZTA5MjlmNDU5ZDc5NjZiNzZmZTY1MGZlNjIzMTIxNTI0MyJ9"
+        },
+        {
+          "resource": "repo://internal/notify/policy/policy.go#L1-L14",
+          "version": "repo-lines-v1:sha256:c14a4a0849b4eeded88bb55e13164ab049eb6eadcb601605fb0da56e1d0c3aef:eyJzZWxlY3RlZExpbmVDb3VudCI6MTQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI1NDVmNGU1MTZkZTYxYzhmZjkxNDA2YzhlOWJjODZlZDU0M2UwYTQzM2RjYTAxOWUyMDAyMDNlZDg4ODVhOGIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMxOTk2MWJiMGY2ODAwZjlkYjRlZmQ0Mjg1MzI3ZDc1ZDBkZjljYTRkOGQzNzY2ZjU1ZjJmYjViY2JhMzliNWUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_f6e62a5b600e42788d838e1316e551da",
+      "statement": "docs/ops-quota-plan.md 是 v2.0 路线图，状态表仍标待实施；当前代码只落地了额度历史 writer，分档调度、预测、cpamp、审批与审计尚未实现。",
+      "evidence": [
+        {
+          "resource": "repo://docs/ops-quota-plan.md#L481-L493",
+          "version": "repo-lines-v1:sha256:9c97e1a310e67f34a610fc15dc3628b22b531144ed2a5e920eb341274ea013fb:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjJlMTBlOTE5ZTBjYWFlYzVlMDc4ZTc0NDdhMjdiYTUzNzE3MWUxZjRjMTNjZTczZDg0OTcwOWFhMTQ1MzNlODgiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdhYzcxNThmNmJmNjlkYmFhYmU5ZDdmYmY4ZDMzMjEwNDkwMzNhODFhYzlkNjQ5YzNjZGNkNTIyYjIyNWQyZDEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijg0MWQ2MTI0ODZkOGNiMzBmZTUzM2UwZTZmNTE2NWExODQ2OTcwZjQ3NzljYjM0NzdhMTg2YzA3NjU0Njg2NGEiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI4NjVjM2QzN2MwMzUwMGJkOGJkZWEwYzg5MTI3OGJmNzYxMzdjMmM0YjM2OTQ2NDcwY2U0YTk0NTIwZGM5MmIifQ"
+        },
+        {
+          "resource": "repo://internal/history/history.go#L1-L20",
+          "version": "repo-lines-v1:sha256:132a455f508acef584d643848d22ac81d1de127db2c84949ab530400818fe0f6:eyJzZWxlY3RlZExpbmVDb3VudCI6MjAsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImNiYmI4OGZmYTAzMzFiYWM3M2Y2MzllNDcyMDE4OTA2ZDJiMGJmNDc1OWIyMTM3NTJkMGQ1OGRmODVjMjk3OGUiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjcwNGE4YWZhMzg4N2YyOTk3NTIzMzUxMDNlMDg2OWYyYmJiMzI5NjA2MzlkYzM4NTkxOGMzZGUxZTExMGU2NzgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA2ZWIzYWE4OWQxYjhkODQxMTJmYTdlOTA2MzI3ZmIyMWE0Njc5ZThkOTM4MjI3Y2VmZDUzNGMzZGM0M2RiNzcifQ"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-23T09:32:07.096Z"
+  }
+}
